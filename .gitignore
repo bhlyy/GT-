@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# generated outputs
+logs/
+log/
+results/*.xlsx
+results/figures/
+
+# checkpoints are large; publish only the best one per folder
+pretrainedmodels/**/*.pt
